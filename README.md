@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hvgldf890/hikari-player/releases/download/v0.0.0.1-beta/Hikari-Setup-Windows-x64.exe"><img src="assets/windows.svg" width="264" alt="Скачать Hikari для Windows x64"></a>
+  <a href="https://github.com/hvgldf890/hikari-player/releases/latest/download/Hikari-Setup-Windows-x64.exe"><img src="assets/windows.svg" width="264" alt="Скачать Hikari для Windows x64"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/hvgldf890/hikari-player/releases/tag/v0.0.0.1-beta">0.0.0.1 Beta</a>　·　Windows 10 и 11　·　x64　·　159 МиБ
+  <a href="https://github.com/hvgldf890/hikari-player/releases/latest">Последняя бета</a>　·　Windows 10 и 11　·　x64
 </p>
 
 <picture>
@@ -47,9 +47,15 @@
 
 ## Первый запуск
 
-1. [Скачайте установщик](https://github.com/hvgldf890/hikari-player/releases/download/v0.0.0.1-beta/Hikari-Setup-Windows-x64.exe) и запустите `Hikari-Setup-Windows-x64.exe`.
+1. [Скачайте установщик](https://github.com/hvgldf890/hikari-player/releases/latest/download/Hikari-Setup-Windows-x64.exe) и запустите `Hikari-Setup-Windows-x64.exe`.
 2. Откройте Hikari через меню «Пуск».
 3. Войдите в аккаунт, чтобы сохранять тайтлы на полке и продолжать просмотр с того места, где остановились.
+
+## Обновления
+
+Когда выйдет новая версия, внизу слева появится кнопка **«Обновить»**. Нажмите её, чтобы скачать обновление и перезапустить Hikari.
+
+Если у вас 0.0.0.0 или 0.0.0.1, один раз [установите свежую версию поверх старой](https://github.com/hvgldf890/hikari-player/releases/latest/download/Hikari-Setup-Windows-x64.exe). Ваши настройки и история сохранятся.
 
 ## Нашли ошибку?
 

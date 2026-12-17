@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hvgldf890/hikari-player/releases/download/v0.0.0.0-beta/Hikari-Setup-Windows-x64.exe"><img src="assets/windows.svg" width="264" alt="Скачать Hikari для Windows x64"></a>
+  <a href="https://github.com/hvgldf890/hikari-player/releases/download/v0.0.0.1-beta/Hikari-Setup-Windows-x64.exe"><img src="assets/windows.svg" width="264" alt="Скачать Hikari для Windows x64"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/hvgldf890/hikari-player/releases/tag/v0.0.0.0-beta">0.0.0.0 Beta</a>　·　Windows 10 и 11　·　x64　·　155 МБ
+  <a href="https://github.com/hvgldf890/hikari-player/releases/tag/v0.0.0.1-beta">0.0.0.1 Beta</a>　·　Windows 10 и 11　·　x64　·　159 МиБ
 </p>
 
 <picture>
@@ -47,7 +47,7 @@
 
 ## Первый запуск
 
-1. [Скачайте установщик](https://github.com/hvgldf890/hikari-player/releases/download/v0.0.0.0-beta/Hikari-Setup-Windows-x64.exe) и запустите `Hikari-Setup-Windows-x64.exe`.
+1. [Скачайте установщик](https://github.com/hvgldf890/hikari-player/releases/download/v0.0.0.1-beta/Hikari-Setup-Windows-x64.exe) и запустите `Hikari-Setup-Windows-x64.exe`.
 2. Откройте Hikari через меню «Пуск».
 3. Войдите в аккаунт, чтобы сохранять тайтлы на полке и продолжать просмотр с того места, где остановились.
 
